@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "name": "anjali",
+      "email": "anjali@gh.co",
+      "Age": "24",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "name": "tapu",
+      "Age": 29,
+      "email": "tapu@gh.co"
+    },
+    {
+      "id": "5",
+      "name": "chirag",
+      "Age": 29,
+      "email": "cccc@gh.co"
+    },
+    {
+      "id": "6c95",
+      "name": "dhaval",
+      "email": "dhaval@34.com",
+      "Age": "10"
+    },
+    {
+      "id": "7b01",
+      "name": "pintu",
+      "email": "pintu@pt.com",
+      "Age": "41"
+    },
+    {
+      "id": "db9b",
+      "name": "nitin",
+      "email": "nitin23@com",
+      "Age": "14"
+    }
+  ]
+}
